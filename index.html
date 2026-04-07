@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ming Dynasty – Imperial Exhibition</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;700&display=swap" rel="stylesheet">
+
+<style>
+  body {
+    margin: 0;
+    font-family: "Noto Serif SC", serif;
+    background: #0d0d0d;
+    color: #f2e9d8;
+    overflow-x: hidden;
+  }
+
+  /* Floating Lantern Animation */
+  @keyframes floatLantern {
+    0% { transform: translateY(100vh) scale(0.6); opacity: 0; }
+    50% { opacity: 1; }
+    100% { transform: translateY(-20vh) scale(1); opacity: 0; }
+  }
+
+  .lantern {
+    position: fixed;
+    width: 80px;
+    opacity: 0.7;
+    animation: floatLantern 18s linear infinite;
+    z-index: 0;
+  }
+
+  .lantern:nth-child(1) { left: 10%; animation-delay: 0s; }
+  .lantern:nth-child(2) { left: 40%; animation-delay: 5s; }
+  .lantern:nth-child(3) { left: 70%; animation-delay: 10s; }
+
+  header {
+    background: url("https://upload.wikimedia.org/wikipedia/commons/1/1e/Forbidden_City_Beijing_Shenwumen_Gate.JPG") center/cover no-repeat;
+    height: 60vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 40px;
+    color: #fff;
+    text-shadow: 0 0 15px #000;
+    border-bottom: 8px solid #b30000;
+    position: relative;
+    z-index: 2;
+  }
+
+  header h1 {
+    font-size: 3.5rem;
+    margin: 0;
+    font-weight: 700;
+  }
+
+  nav {
+    background: #b30000;
+    padding: 12px 40px;
+    display: flex;
+    gap: 25px;
+    position: sticky;
+    top: 0;
+    z-index: 5;
+    border-bottom: 3px solid #ffd700;
+  }
+
+  nav a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 700;
+  }
+
+  nav a:hover {
+    color: #ffd700;
+  }
+
+  main {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 0 20px;
+  }
+
+  section {
+    margin-bottom: 70px;
+    padding: 30px;
+    background: rgba(26, 26, 26, 0.9);
+    border-left: 6px solid #b30000;
+    border-radius: 6px;
+    box-shadow: 0 0 25px rgba(255, 0, 0, 0.15);
+  }
+
+  h2 {
+    color: #ffd700;
+    font-size: 2.2rem;
+  }
+
+  .image-box {
+    margin: 20px 0;
+    border: 4px solid #b30000;
+    border-radius: 6px;
+    overflow: hidden;
+  }
+
+  .image-box img {
+    width: 100%;
+  }
+
+  .map-click {
+    cursor: pointer;
+    transition: 0.3s;
+  }
+
+  .map-click:hover {
+    transform: scale(1.03);
+    filter: brightness(1.2);
+  }
+
+  footer {
+    text-align: center;
+    padding: 20px;
+    color: #aaa;
+    border-top: 2px solid #b30000;
+  }
+</style>
+</head>
+
+<body>
+
+<!-- Lanterns -->
+<img class="lantern" src="https://i.imgur.com/4YQZ4yM.png">
+<img class="lantern" src="https://i.imgur.com/4YQZ4yM.png">
+<img class="lantern" src="https://i.imgur.com/4YQZ4yM.png">
+
+<header>
+  <h1>明朝 • The Ming Dynasty</h1>
+  <p>1368–1644 CE • Explore China’s Golden Age</p>
+</header>
+
+<nav>
+  <a href="index.html">Home</a>
+  <a href="china.html">China</a>
+  <a href="dynasties.html">Dynasties</a>
+  <a href="https://en.wikipedia.org/wiki/Ming_dynasty" target="_blank">Wikipedia</a>
+</nav>
+
+<main>
+
+<section>
+  <h2>Click the Map to Explore China</h2>
+  <div class="image-box">
+    <a href="china.html">
+      <img class="map-click" src="https://upload.wikimedia.org/wikipedia/commons/0/0e/Ming_Dynasty_Map.jpg">
+    </a>
+  </div>
+</section>
+
+<section>
+  <h2>Learn About Other Dynasties</h2>
+  <p>Click below to explore China’s long imperial history.</p>
+
+  <div class="image-box">
+    <a href="dynasties.html">
+      <img class="map-click" src="https://upload.wikimedia.org/wikipedia/commons/1/1a/Chinese_Dynasties_Timeline.png">
+    </a>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  © 2026 • Imperial China Interactive Website
+</footer>
+
+</body>
+</html>
+
